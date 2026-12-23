@@ -312,9 +312,9 @@ Potential improvements include:
 
 ## Author
 
-Somesh Pyla
+Farhana Nousheen
 
-Bachelor of Technology in Computer Science and Engineering
+Bachelor of Technology in Electronics and Communication  Engineering
 
 Java Full Stack Developer
 
